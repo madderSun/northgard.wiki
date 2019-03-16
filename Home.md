@@ -12,7 +12,7 @@ http://kwknkwkn.hatenablog.jp/entry/2018/02/18/211604<br>
 例)C:\steam\steamapps\common\Northgard\res.bak<br>
 <br>
 ### 4.翻訳ファイルのダウンロード
-本GitHubで最新の翻訳ファイルをダウンロードします。<br>
+本GitHubのcodeから最新の翻訳ファイルをダウンロードします。<br>
 例)20190316_lang.zip<br>
 <br>
 ### 5.翻訳ファイルを解凍し、対象ファイルを日本語化ツールのlangフォルダに上書き保存します。
